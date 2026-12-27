@@ -1,0 +1,81 @@
+/* STYLE COMMUN : prevenir le groupe avant de modifier */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdf6f0;
+  color: #1f1b18;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+h1, h2, .logo { font-family: Georgia, serif; font-weight: normal; }
+.logo { font-size: 26px; }
+
+/* Menu */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px 40px;
+  padding: 18px 40px;
+}
+.menu { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14px; }
+.menu a { padding-bottom: 4px; border-bottom: 1px solid transparent; }
+.menu a:hover, .menu a.active { border-bottom-color: #1f1b18; }
+
+/* Banniere : ajouter l'image de fond dans le CSS de chaque page */
+.banner {
+  background-color: #d8c6b5;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 40px;
+}
+.banner h1 { font-size: 44px; margin-bottom: 10px; }
+
+/* Bouton : <a class="btn"> ou <button class="btn"> */
+.btn {
+  display: inline-block;
+  background-color: #1f1b18;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn:hover { background-color: #4a4039; }
+
+/* Produits : une div "products" qui contient des div "card" */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 40px;
+}
+.card { text-align: center; }
+.card img { width: 100%; height: 260px; object-fit: cover; }
+.card .price { margin: 10px 0; font-weight: bold; }
+
+/* Footer */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background-color: #eaddcf;
+  padding: 20px 40px;
+  font-size: 13px;
+}
+.footer nav { display: flex; gap: 20px; }
+
+/* Telephone et tablette */
+@media (max-width: 800px) {
+  .products { grid-template-columns: repeat(2, 1fr); }
+  .header, .banner, .products, .footer { padding-left: 20px; padding-right: 20px; }
+}
