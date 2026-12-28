@@ -1,1 +1,18 @@
-/* Style de la page bags.html uniquement */
+html {
+  scroll-behavior: smooth;
+}
+
+.bags-banner {
+  background-image: url("../images/banner.jpg");
+}
+
+.bags-banner .btn {
+  margin-top: 20px;
+}
+
+.card img {
+  transition: transform 0.3s;
+}
+.card img:hover {
+  transform: scale(1.03);
+}
