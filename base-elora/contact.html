@@ -6,6 +6,7 @@
   <title>Contact - ÉLORA</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
@@ -26,13 +27,60 @@
   </header>
 
   <main>
-    <!-- BANNIERE -->
-    <section class="banner">
-      <h1>Contact Us</h1>
-      <p>We'd love to hear from you.</p>
-    </section>
 
-    <!-- CONTENU DE LA PAGE : a completer ici -->
+    <!-- BANNIERE -->
+    <section class="contact-section">
+
+      <img class="contact-bg" src="images/contact banner.png"
+           alt="Floral decoration">
+
+      <div class="contact-info">
+
+        <h1>Contact Us</h1>
+        <p class="subtitle">We'd love to hear from you.</p>
+
+        <!-- INFORMATIONS DE CONTACT -->
+        <div class="contact-details">
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            123 Fashion Street, Tunis
+          </p>
+
+          <p>
+            <i class="fa-regular fa-envelope"></i>
+            <a href="mailto:hello@elora.com">hello@elora.com</a>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+21671000000">+216 71 000 000</a>
+          </p>
+
+        </div>
+
+      
+
+      </div>
+
+      <!-- CONTENU DE LA PAGE -->
+      <form class="contact-form">
+
+        <input type="text" name="name"
+               placeholder="Name" aria-label="Name" required>
+
+        <input type="email" name="email"
+               placeholder="Email" aria-label="Email" required>
+
+        <textarea name="message"
+                  placeholder="Your Message"
+                  aria-label="Your Message" required></textarea>
+
+        <button type="button">Send Message</button>
+
+      </form>
+
+    </section>
 
   </main>
 
