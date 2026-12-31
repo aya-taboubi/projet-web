@@ -1,1 +1,122 @@
-/* Style de la page accessories.html uniquement */
+.banner {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  height: 300px;
+  padding: 90px 50px;
+  background-color: #d9cbbd;
+}
+
+.banner img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;
+  height: 100%;
+  object-fit: contain;
+  object-position: right center;
+}
+
+.banner h1, .banner p {
+  position: relative;
+}
+
+.content {
+  display: flex;
+  gap: 40px;
+  padding: 50px;
+}
+
+.categories {
+  width: 220px;
+}
+
+.categories h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #b39b85;
+}
+
+.categories input {
+  display: none;
+}
+
+.categories label {
+  display: block;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.categories input:checked + label {
+  background-color: #eadfd4;
+  font-weight: bold;
+}
+
+.products {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-content: start;
+}
+
+.product {
+  display: none;
+  text-align: center;
+  background-color: white;
+  border-radius: 12px;
+  padding: 12px 12px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  background-color: #f3ebe4;
+  border-radius: 8px;
+}
+
+.product h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 18px;
+  margin: 15px 0 8px;
+}
+
+.product p {
+  margin: 0 0 15px;
+  font-weight: bold;
+}
+
+.product button {
+  background-color: #1f1b18;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+.content:not(:has(input:checked)) .star {
+  display: block;
+}
+
+.content:has(#sunglasses:checked) .sunglasses {
+  display: block;
+}
+
+.content:has(#belts:checked) .belts {
+  display: block;
+}
+
+.content:has(#scarves:checked) .scarves {
+  display: block;
+}
+
+.content:has(#hair:checked) .hair {
+  display: block;
+}
