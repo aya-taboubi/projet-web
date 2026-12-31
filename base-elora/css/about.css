@@ -1,1 +1,117 @@
-/* Style de la page about.html uniquement */
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  margin: 20px;
+  background-color: #e9dfd3;
+}
+
+.about-image {
+  width: 50%;
+}
+
+.about-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.about-text {
+  width: 50%;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-btn {
+  display: inline-block;
+  background-color: #211d19;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.about-btn:hover {
+  background-color: #75685c;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+  text-align: center;
+  padding: 45px 30px;
+}
+
+.mission-section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #817469;
+  margin-bottom: 30px;
+}
+
+.mission-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.mission-card {
+  background-color: #e9dfd3;
+  padding: 30px 20px;
+  width: 30%;
+}
+
+.mission-card h3 {
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .about-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .about-image,
+  .about-text {
+    width: 100%;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+  .mission-container {
+    flex-direction: column;
+  }
+
+  .mission-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
